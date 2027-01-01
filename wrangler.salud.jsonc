@@ -1,0 +1,8 @@
+// Entrada de los datos de Apple Health (Health Auto Export). Fuera de Cloudflare Access: solo recibe, con clave propia.
+{
+  "name": "firme-salud",
+  "main": "src/salud.js",
+  "compatibility_date": "2026-12-01",
+  "d1_databases": [{ "binding": "DB", "database_name": "mi-gimnasio", "database_id": "TU-DATABASE-ID" }],
+  "observability": { "enabled": false } // son datos de salud: sin registros
+}

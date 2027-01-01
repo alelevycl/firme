@@ -1,0 +1,18 @@
+{
+  "name": "mi-gimnasio",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "migrate": "wrangler d1 migrations apply mi-gimnasio --remote",
+    "static": "python3 scripts/publish-static.py && wrangler d1 execute mi-gimnasio --remote --file dist/static.sql",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "wrangler": "^4"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.25.0"
+  }
+}

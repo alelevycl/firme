@@ -1,0 +1,9 @@
+// Demo pública sin ingreso: mismo código, otra base (solo archivos de la interfaz) y DEMO=1.
+// La API devuelve datos de ejemplo y no guarda nada. No usa la base de datos real.
+{
+  "name": "mi-gimnasio-demo",
+  "main": "src/worker.js",
+  "compatibility_date": "2026-12-01",
+  "vars": { "DEMO": "1" },
+  "d1_databases": [{ "binding": "DB", "database_name": "mi-gimnasio-demo", "database_id": "TU-DATABASE-ID-DEMO" }]
+}

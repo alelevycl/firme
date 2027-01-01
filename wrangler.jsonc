@@ -1,0 +1,16 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "mi-gimnasio",
+  "main": "src/worker.js",
+  "compatibility_date": "2026-12-01",
+  // La interfaz (public/) se guarda en la tabla static_files de D1: ver scripts/publish-static.py
+  "d1_databases": [
+    { "binding": "DB", "database_name": "mi-gimnasio", "database_id": "TU-DATABASE-ID", "migrations_dir": "migrations" }
+  ],
+  // Cloudflare Access: dirección de tu equipo y el "Application Audience (AUD) Tag" de la aplicación
+  "vars": { "ACCESS_TEAM": "https://TU-EQUIPO.cloudflareaccess.com", "ACCESS_AUD": "TU-AUD" },
+  // Workers AI: pasa a texto los audios de comida (src/plate.js)
+  "ai": { "binding": "AI" },
+  "observability": { "enabled": true }
+  // Secreto ANTHROPIC_API_KEY: clave de Claude del usuario, para calcular las comidas por foto o audio (src/plate.js). Se carga en Cloudflare, nunca en el repo.
+}
